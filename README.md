@@ -23,6 +23,10 @@ Wgraj plik MP3 do folderu `muzyka` i dopisz wiersz do listy `UTWORY` na górze p
 
 Długość i tempo strona odczyta sama. Najlepiej działają utwory do 10 minut. Na publikowanie cudzych nagrań potrzebna jest zgoda właścicieli praw.
 
+## Wersja pokazowa
+
+Strona działa pod adresem https://pawel202685.github.io/dj-damiano/ i pod tym adresem prosi Google, żeby jej nie pokazywał w wynikach. Na dj-damiano.pl ta blokada się nie włącza.
+
 ## Przed startem
 
 - Potwierdzić, że fotografowie i osoby na zdjęciach zgadzają się na ich użycie.
